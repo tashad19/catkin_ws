@@ -1,0 +1,2 @@
+hello_world:robot_actions:sensor_data:service
+-DCATKIN_DEVEL_PREFIX=/home/tashad/catkin_ws/devel -DCMAKE_INSTALL_PREFIX=/home/tashad/catkin_ws/install -G Unix Makefiles

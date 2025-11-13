@@ -1,0 +1,8 @@
+prefix=/home/tashad/catkin_ws/devel
+
+Name: robot_actions
+Description: Description of robot_actions
+Version: 0.0.0
+Cflags: -I/home/tashad/catkin_ws/devel/include
+Libs: -L${prefix}/lib 
+Requires: actionlib actionlib_msgs message_generation rospy std_msgs
